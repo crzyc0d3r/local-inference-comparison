@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="361" height="943" viewBox="0 0 361 943" role="img" aria-labelledby="title description">
+  <title id="title">Local inference comparison workflow from compare.py options to Medians and aggregate wall throughput</title>
+  <desc id="description">compare.py options → Discover local model IDs. Discover local model IDs → Excluded warmup requests. Excluded warmup requests → Measured chat POST requests. Measured chat POST requests → sse.py incremental event parser. sse.py incremental event parser → client.py visible latency and native usage. client.py visible latency and native usage → Per-request JSON records. Per-request JSON records → Medians and aggregate wall throughput.</desc>
+  <style>
+    svg{--bg:#f8fafc;--outline:#c8d7e6;--surface:#fff;--ink:#102947;--soft:#38516c;--border:#a4b9cf;--inverted:#fff;--slate:#526e8a;--cluster:#eef3f9;--tile:#fff}
+    .blue{color:#255cbd}.green{color:#007569}.violet{color:#6747b3}.amber{color:#aa4d11}.red{color:#af3947}.ink{color:var(--ink)}.gray{color:var(--slate)}
+    .page{fill:var(--bg);stroke:var(--outline);stroke-width:1.8}.panel{fill:var(--cluster);stroke:var(--border);stroke-width:1.5;stroke-dasharray:6 5}
+    .node{fill:var(--surface);stroke:currentColor;stroke-opacity:.62;stroke-width:1.8}
+    text{font-family:"Segoe UI","Helvetica Neue",Arial,sans-serif;text-anchor:middle;font-size:18px;font-weight:600;fill:var(--ink)}
+    .sub{font-size:17px;font-weight:400;fill:var(--soft)}.head{font-size:17px;fill:var(--soft)}.badge{font-size:16px;fill:currentColor}
+    .edge,.glyph{stroke:currentColor;stroke-width:2.65;fill:none;stroke-linecap:round;stroke-linejoin:round}
+    .dash{stroke-dasharray:7 6}.edge-bg{stroke:var(--bg);stroke-width:6;fill:none}.arrow{fill:currentColor;stroke:currentColor;stroke-width:1;stroke-linejoin:round}
+    .well{fill:currentColor;fill-opacity:.10}.pill{fill:var(--tile);stroke:currentColor;stroke-opacity:.36;stroke-width:1.2}
+    .ink .node{fill:var(--ink);stroke:var(--ink)}.ink text{fill:var(--inverted)}.ink use{color:var(--inverted)}.ink .well{fill:var(--inverted);fill-opacity:.15}
+    @media(prefers-color-scheme:dark){
+      svg{--bg:#0e1928;--outline:#344862;--surface:#1a2b41;--ink:#e2efff;--soft:#c4d4e9;--border:#526b88;--inverted:#10213a;--slate:#a3bad2;--cluster:#132235;--tile:#14243a}
+      .blue{color:#94baff}.green{color:#64dfc6}.violet{color:#c4adff}.amber{color:#ffbc7f}.red{color:#ff9eac}
+    }
+  </style>
+  <defs>
+    <g id="i-chip" class="glyph"><rect x="9" y="9" width="30" height="30" rx="5"/><path d="M17 17h14v14H17ZM17 3v6m14-6v6m-14 30v6m14-6v6M3 17h6m-6 14h6m30-14h6m-6 14h6"/></g>
+    <g id="i-clock" class="glyph"><circle cx="24" cy="24" r="20"/><path d="M24 11v14l9 6"/></g>
+    <g id="i-filter" class="glyph"><path d="M4 7h40L29 25v13l-10 5V25ZM12 16h24"/></g>
+    <g id="i-scale" class="glyph"><path d="M24 5v36m-10 1h20M6 12h36M10 12 2 29q8 10 16 0Zm28 0-8 17q8 10 16 0ZM2 29h16m12 0h16"/></g>
+    <g id="i-send" class="glyph"><path d="M3 20 44 5 30 44l-9-16ZM21 28 44 5M21 28l-4 12 9-5"/></g>
+    <g id="i-shield" class="glyph"><path d="M24 3 6 10v10q0 15 18 25 18-10 18-25V10zM15 23l6 6 12-13"/></g>
+  </defs>
+  <rect x="1" y="1" width="359" height="941" rx="22" class="page"/>
+  <g transform="translate(26 26)">
+    <g class="gray"><path d="M154.5,68.3 C154.5,77.85 154.5,88.45 154.5,98.67" class="edge-bg"/><path d="M154.5,68.3 C154.5,77.85 154.5,88.45 154.5,98.67" class="edge"/><polygon class="arrow" points="158.11,98.48 154.5,108.78 150.9,98.48"/></g>
+    <g class="gray"><path d="M154.5,181.3 C154.5,190.85 154.5,201.44 154.5,211.66" class="edge-bg"/><path d="M154.5,181.3 C154.5,190.85 154.5,201.44 154.5,211.66" class="edge"/><polygon class="arrow" points="158.11,211.48 154.5,221.78 150.9,211.48"/></g>
+    <g class="gray"><path d="M154.5,294.25 C154.5,303.72 154.5,314.26 154.5,324.55" class="edge-bg"/><path d="M154.5,294.25 C154.5,303.72 154.5,314.26 154.5,324.55" class="edge"/><polygon class="arrow" points="158.11,324.53 154.5,334.83 150.9,324.53"/></g>
+    <g class="gray"><path d="M154.5,415.32 C154.5,424.96 154.5,435.5 154.5,445.71" class="edge-bg"/><path d="M154.5,415.32 C154.5,424.96 154.5,435.5 154.5,445.71" class="edge"/><polygon class="arrow" points="158.11,445.57 154.5,455.87 150.9,445.57"/></g>
+    <g class="gray"><path d="M154.5,536.32 C154.5,545.96 154.5,556.5 154.5,566.71" class="edge-bg"/><path d="M154.5,536.32 C154.5,545.96 154.5,556.5 154.5,566.71" class="edge"/><polygon class="arrow" points="158.11,566.57 154.5,576.87 150.9,566.57"/></g>
+    <g class="gray"><path d="M154.5,657.34 C154.5,667.05 154.5,677.65 154.5,687.81" class="edge-bg"/><path d="M154.5,657.34 C154.5,667.05 154.5,677.65 154.5,687.81" class="edge"/><polygon class="arrow" points="158.11,687.49 154.5,697.79 150.9,687.49"/></g>
+    <g class="gray"><path d="M154.5,770.26 C154.5,779.73 154.5,790.27 154.5,800.55" class="edge-bg"/><path d="M154.5,770.26 C154.5,779.73 154.5,790.27 154.5,800.55" class="edge"/><polygon class="arrow" points="158.11,800.54 154.5,810.84 150.9,800.54"/></g>
+    <g class="ink"><rect class="node" x="29.5" y="0" width="250" height="68" rx="14"/><circle class="well" cx="60.5" cy="34" r="20"/><use xlink:href="#i-scale" transform="translate(47.3,20.8) scale(.55)"/><text x="175.5" y="40" class="main">compare.py options</text></g>
+    <g class="violet"><rect class="node" x="9.5" y="113" width="290" height="68" rx="14"/><circle class="well" cx="40.5" cy="147" r="20"/><use xlink:href="#i-chip" transform="translate(27.3,133.8) scale(.55)"/><text x="175.5" y="153" class="main">Discover local model IDs</text></g>
+    <g class="green"><rect class="node" x="0" y="225.99" width="309" height="68" rx="14"/><circle class="well" cx="31" cy="259.99" r="20"/><use xlink:href="#i-filter" transform="translate(17.8,246.79) scale(.55)"/><text x="175.5" y="265.99" class="main">Excluded warmup requests</text></g>
+    <g class="blue"><rect class="node" x="26.5" y="338.99" width="256" height="76" rx="14"/><circle class="well" cx="57.5" cy="376.99" r="20"/><use xlink:href="#i-send" transform="translate(44.3,363.79) scale(.55)"/><text x="175.5" y="371.49" class="main">Measured chat POST</text><text x="175.5" y="394.49" class="main">requests</text></g>
+    <g class="blue"><rect class="node" x="9.5" y="460" width="290" height="76" rx="14"/><circle class="well" cx="40.5" cy="498" r="20"/><use xlink:href="#i-filter" transform="translate(27.3,484.8) scale(.55)"/><text x="175.5" y="492.5" class="main">sse.py incremental event</text><text x="175.5" y="515.5" class="main">parser</text></g>
+    <g class="violet"><rect class="node" x="16.5" y="581" width="276" height="76" rx="14"/><circle class="well" cx="47.5" cy="619" r="20"/><use xlink:href="#i-clock" transform="translate(34.3,605.8) scale(.55)"/><text x="175.5" y="613.5" class="main">client.py visible latency</text><text x="175.5" y="636.5" class="main">and native usage</text></g>
+    <g class="blue"><rect class="node" x="4.5" y="702" width="300" height="68" rx="14"/><circle class="well" cx="35.5" cy="736" r="20"/><use xlink:href="#i-send" transform="translate(22.3,722.8) scale(.55)"/><text x="175.5" y="742" class="main">Per-request JSON records</text></g>
+    <g class="ink"><rect class="node" x="13.5" y="815" width="282" height="76" rx="14"/><circle class="well" cx="44.5" cy="853" r="20"/><use xlink:href="#i-shield" transform="translate(31.3,839.8) scale(.55)"/><text x="175.5" y="847.5" class="main">Medians and aggregate</text><text x="175.5" y="870.5" class="main">wall throughput</text></g>
+  </g>
+</svg>

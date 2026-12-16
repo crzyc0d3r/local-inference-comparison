@@ -8,7 +8,7 @@ This makes complete local engine paths comparable without depending on one engin
 
 Python 3.10+ is sufficient for the client; it has no third-party dependencies. The inference servers have separate platform, model, and memory requirements. Uzu and MLX require a supported Apple environment; this client itself also runs on Windows and Linux.
 
-```text
+```sh
 python -m pip install -r requirements.txt
 python -B -m unittest discover -s tests -v
 python -B compare.py --help
@@ -22,19 +22,19 @@ Install a server using its upstream instructions, verify its installed version a
 
 Uzu / Mirai CLI:
 
-```text
+```sh
 mirai server --model trymirai/Qwen3.5-9B-M --port 8000 --no-prefix-cache
 ```
 
 MLX LM:
 
-```text
+```sh
 mlx_lm.server --model mlx-community/Qwen3.5-9B-4bit --port 8001
 ```
 
 llama.cpp:
 
-```text
+```sh
 llama-server -hf unsloth/Qwen3.5-9B-MTP-GGUF:Q4_K_S --alias qwen3.5-9b-q4-k-s -ngl 99 -fa on -c 8192 -np 1 --port 8002
 ```
 
@@ -44,14 +44,14 @@ The llama.cpp example runs one slot with an explicit context budget; it does not
 
 While the chosen server is ready, inspect its actual advertised model IDs:
 
-```text
+```sh
 python -B compare.py uzu --list-models
 python -B compare.py uzu --runs 3 --warmups 1 --output results/uzu.json
 ```
 
 With exactly one advertised ID, the client selects it automatically. With multiple IDs, pass the exact one explicitly:
 
-```text
+```sh
 python -B compare.py mlx --model mlx-community/Qwen3.5-9B-4bit --runs 3 --warmups 1 --output results/mlx.json
 python -B compare.py llama --model qwen3.5-9b-q4-k-s --runs 3 --warmups 1 --output results/llama.json
 ```
@@ -78,7 +78,7 @@ The parser supports UTF-8 across byte boundaries, LF/CRLF/CR framing, multiline 
 
 Summaries include medians and their available sample counts. Aggregate throughput is total native completion tokens divided by total wall time, and remains `null` if any measured request lacks a completion count. JSON outputs include the prompt and generated text; `results/` is ignored by Git.
 
-## CODE MAP
+## Code map
 
 | File | Responsibility and connections |
 | --- | --- |
@@ -89,16 +89,7 @@ Summaries include medians and their available sample counts. Aggregate throughpu
 | `requirements.txt` | Documents the standard-library-only Python requirement. |
 | `.gitignore` | Excludes Python caches, environments, generated results, datasets, and model weights. |
 
-```mermaid
-flowchart LR
-    CLI[compare.py options] --> D[Discover local model IDs]
-    D --> W[Excluded warmup requests]
-    W --> H[Measured chat POST requests]
-    H --> S[sse.py incremental event parser]
-    S --> M[client.py visible latency and native usage]
-    M --> R[Per-request JSON records]
-    R --> A[Medians and aggregate wall throughput]
-```
+![Local inference comparison workflow from compare.py options to Medians and aggregate wall throughput](docs/architecture.svg)
 
 ## Upstream references
 
